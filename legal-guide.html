@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Guide - Safe Haven</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page legal-page">
+        <div class="container">
+            <button class="btn btn-ghost back-btn" onclick="navigateTo('dashboard.html')">
+                ← Back to Dashboard
+            </button>
+
+            <div class="page-header">
+                <div class="header-icon">📚</div>
+                <h1>Legal Guide</h1>
+                <p>Essential information about your rights, understanding abuse, and safety strategies</p>
+            </div>
+
+            <div class="emergency-banner">
+                <div class="banner-content">
+                    <div class="banner-left">
+                        <span class="warning-icon">📞</span>
+                        <div>
+                            <p class="banner-title">Need immediate legal help?</p>
+                            <p class="banner-subtitle">Contact legal aid services or emergency hotlines</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Get Help Now</button>
+                </div>
+            </div>
+
+            <div class="legal-sections">
+                <div class="legal-section">
+                    <div class="section-header">
+                        <div class="section-icon">🛡️</div>
+                        <h2>Know Your Rights</h2>
+                    </div>
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Right to Safety</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>You have the fundamental right to live free from violence and abuse. No one has the right to hurt you physically, emotionally, or sexually.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Right to Privacy</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Your personal information, communications, and location are private. You control who has access to this information.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Right to Legal Protection</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>You can seek restraining orders, protection orders, and other legal remedies. Law enforcement is required to respond to domestic violence calls.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Right to Support Services</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>You have the right to access counseling, shelter, legal advocacy, and other support services, often at no cost.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="legal-section">
+                    <div class="section-header">
+                        <div class="section-icon">⚠️</div>
+                        <h2>Understanding Abuse</h2>
+                    </div>
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Physical Abuse</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Hitting, slapping, pushing, choking, or any form of physical violence. Also includes withholding medical care or medication.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Emotional/Psychological Abuse</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Threats, intimidation, humiliation, isolation from friends/family, excessive jealousy, or controlling behavior.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Sexual Abuse</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Any unwanted sexual contact, rape, or being forced into sexual activities. Marital rape is also illegal.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Financial Abuse</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Controlling access to money, preventing employment, hiding assets, or using financial resources as a means of control.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Digital Abuse</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Monitoring online activity, stealing passwords, non-consensual sharing of intimate images, or using technology to harass.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="legal-section">
+                    <div class="section-header">
+                        <div class="section-icon">📋</div>
+                        <h2>Safety Strategy</h2>
+                    </div>
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Safety Planning</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Create a detailed plan for leaving safely, including where to go, what to take, and who to contact. Practice the plan when it's safe to do so.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Emergency Kit</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Keep important documents (ID, social security cards, bank info), medications, clothes, and money in a safe, accessible place.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Communication Safety</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Use safe devices to communicate. Clear browser history, use private/incognito browsing, and consider having a separate email account.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Financial Safety</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Open a separate bank account if possible. Keep some emergency money hidden. Document any financial abuse for legal proceedings.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                                <span>Legal Documentation</span>
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Document incidents with photos, dates, and details. Keep copies of police reports, medical records, and any threatening messages.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="disclaimers">
+                <h3>Important Legal Disclaimers</h3>
+                <ul>
+                    <li>This information is for educational purposes only and does not constitute legal advice.</li>
+                    <li>Laws vary by state and jurisdiction. Consult with a qualified attorney for advice specific to your situation.</li>
+                    <li>If you're in immediate danger, contact emergency services (911) or local law enforcement.</li>
+                    <li>Free legal aid services are available in most areas for those who qualify based on income.</li>
+                </ul>
+            </div>
+
+            <div class="additional-resources">
+                <h3>Additional Resources</h3>
+                <div class="resource-buttons">
+                    <button class="btn btn-outline">Find Legal Aid</button>
+                    <button class="btn btn-outline">Court Advocacy</button>
+                    <button class="btn btn-outline">Know Your State Laws</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="legal-guide.js"></script>
+</body>
+</html>

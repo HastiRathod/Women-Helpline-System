@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Safe Haven</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page dashboard-page">
+        <div class="container">
+            <header class="dashboard-header">
+                <div class="header-content">
+                    <div class="header-left">
+                        <div class="header-icon">❤️</div>
+                        <div>
+                            <h1>Your Safe Haven</h1>
+                            <p>How can we support you today?</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-ghost" onclick="navigateTo('index.html')">
+                        🚪 Sign Out
+                    </button>
+                </div>
+            </header>
+
+            <div class="emergency-banner">
+                <div class="banner-content">
+                    <div class="banner-left">
+                        <span class="warning-icon">⚠️</span>
+                        <div>
+                            <p class="banner-title">In immediate danger?</p>
+                            <p class="banner-subtitle">Call emergency services: 1091 </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-card crisis" onclick="navigateTo('crisis-assessment.html')">
+                    <div class="card-header">
+                        <div class="card-icon">⚠️</div>
+                        <h3>Crisis Assessment</h3>
+                    </div>
+                    <p>Quick evaluation to determine your current situation</p>
+                </div>
+
+                <div class="menu-card support" onclick="navigateTo('contact-support.html')">
+                    <div class="card-header">
+                        <div class="card-icon">📞</div>
+                        <h3>Contact Support</h3>
+                    </div>
+                    <p>Connect with trained professionals immediately</p>
+                </div>
+
+                <div class="menu-card volunteer" onclick="navigateTo('volunteering.html')">
+                    <div class="card-header">
+                        <div class="card-icon">👥</div>
+                        <h3>Volunteering</h3>
+                    </div>
+                    <p>Join our community of support volunteers</p>
+                </div>
+
+                <div class="menu-card feedback" onclick="navigateTo('feedback.html')">
+                    <div class="card-header">
+                        <div class="card-icon">💬</div>
+                        <h3>Feedback</h3>
+                    </div>
+                    <p>Share your experience to help us improve</p>
+                </div>
+
+                <div class="menu-card legal" onclick="navigateTo('legal-guide.html')">
+                    <div class="card-header">
+                        <div class="card-icon">📚</div>
+                        <h3>Legal Guide</h3>
+                    </div>
+                    <p>Know your rights and available resources</p>
+                </div>
+            </div>
+
+            <div class="support-message">
+                <div class="message-icon">❤️</div>
+                <h3>You're Not Alone</h3>
+                <p>Remember that seeking help is a sign of strength. Our community is here to support you every step of the way.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

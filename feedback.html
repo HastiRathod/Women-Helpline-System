@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - Safe Haven</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page feedback-page">
+        <div class="container">
+            <button class="btn btn-ghost back-btn" onclick="navigateTo('dashboard.html')">
+                ← Back to Dashboard
+            </button>
+
+            <div class="page-header">
+                <div class="header-icon">💬</div>
+                <h1>Share Your Feedback</h1>
+                <p>Your voice matters. Help us improve our services for everyone.</p>
+            </div>
+
+            <div class="feedback-form-container">
+                <form class="feedback-form" onsubmit="handleFeedbackSubmit(event)">
+                    <div class="input-group">
+                        <label for="serviceUsed">Which service did you use?</label>
+                        <select id="serviceUsed" required>
+                            <option value="">Select a service</option>
+                            <option value="crisis-assessment">Crisis Assessment</option>
+                            <option value="contact-support">Contact Support</option>
+                            <option value="legal-guide">Legal Guide</option>
+                            <option value="volunteering">Volunteering</option>
+                            <option value="general">General Website</option>
+                        </select>
+                    </div>
+
+                    <div class="rating-group">
+                        <label class="group-label">How would you rate your experience?</label>
+                        <div class="rating-stars">
+                            <input type="radio" name="rating" value="5" id="star5">
+                            <label for="star5">⭐</label>
+                            <input type="radio" name="rating" value="4" id="star4">
+                            <label for="star4">⭐</label>
+                            <input type="radio" name="rating" value="3" id="star3">
+                            <label for="star3">⭐</label>
+                            <input type="radio" name="rating" value="2" id="star2">
+                            <label for="star2">⭐</label>
+                            <input type="radio" name="rating" value="1" id="star1">
+                            <label for="star1">⭐</label>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="experience">Tell us about your experience</label>
+                        <textarea id="experience" placeholder="What went well? What could we improve?" required></textarea>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="suggestions">Suggestions for improvement</label>
+                        <textarea id="suggestions" placeholder="Any specific suggestions or features you'd like to see?"></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="anonymous">
+                            <span>Submit feedback anonymously</span>
+                        </label>
+                    </div>
+
+                    <div class="input-group" id="contactInfo">
+                        <label for="contactEmail">Email (optional - for follow-up)</label>
+                        <input type="email" id="contactEmail" placeholder="your.email@example.com">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Submit Feedback</button>
+                </form>
+
+                <div class="feedback-footer">
+                    <div class="privacy-note">
+                        <p>🔒 Your feedback is confidential and helps us improve our services. If you choose to provide contact information, we may reach out for clarification or follow-up.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="feedback.js"></script>
+</body>
+</html>

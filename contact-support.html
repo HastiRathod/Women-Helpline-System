@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Support - Safe Haven</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page support-page">
+        <div class="container">
+            <button class="btn btn-ghost back-btn" onclick="navigateTo('dashboard.html')">
+                ← Back to Dashboard
+            </button>
+
+            <div class="page-header">
+                <h1>Contact Support</h1>
+                <p>Choose the support method that feels most comfortable for you</p>
+            </div>
+
+            <div class="emergency-banner">
+                <div class="banner-content">
+                    <div class="banner-left">
+                        <span class="warning-icon">📞</span>
+                        <div>
+                            <p class="banner-title">Emergency? Call 1091</p>
+                            <p class="banner-subtitle">For immediate life-threatening situations</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="window.open('tel:1091')">Call 1091</button>
+                </div>
+            </div>
+
+            <div class="support-grid">
+                <div class="support-card emergency">
+                    <div class="card-header">
+                        <div class="card-icon">📞</div>
+                        <h3>Emergency Call</h3>
+                    </div>
+                    <p class="card-description">Immediate assistance available 24/7</p>
+                    <p class="card-details">Connect instantly with trained crisis counselors</p>
+                    <div class="availability">
+                        <span class="time-icon">⏰</span>
+                        <span>Available 24/7</span>
+                    </div>
+                    <button class="btn btn-primary btn-full">Call Now</button>
+                </div>
+
+                <div class="support-card chat">
+                    <div class="card-header">
+                        <div class="card-icon">💬</div>
+                        <h3>Live Chat</h3>
+                    </div>
+                    <p class="card-description">Real-time text support with counselors</p>
+                    <p class="card-details">Private, secure messaging with immediate response</p>
+                    <div class="availability">
+                        <span class="time-icon">⏰</span>
+                        <span>Available 24/7</span>
+                    </div>
+                    <button class="btn btn-primary btn-full">Start Chat</button>
+                </div>
+
+                <div class="support-card sms">
+                    <div class="card-header">
+                        <div class="card-icon">📱</div>
+                        <h3>SMS Support</h3>
+                    </div>
+                    <p class="card-description">Text-based support you can access anywhere</p>
+                    <p class="card-details">Discrete support via text message</p>
+                    <div class="availability">
+                        <span class="time-icon">⏰</span>
+                        <span>Response within 30 min</span>
+                    </div>
+                    <button class="btn btn-primary btn-full">Send SMS</button>
+                </div>
+
+                <div class="support-card email">
+                    <div class="card-header">
+                        <div class="card-icon">📧</div>
+                        <h3>Email Support</h3>
+                    </div>
+                    <p class="card-description">Detailed written support and resources</p>
+                    <p class="card-details">Comprehensive guidance and follow-up support</p>
+                    <div class="availability">
+                        <span class="time-icon">⏰</span>
+                        <span>Response within 2 hours</span>
+                    </div>
+                    <button class="btn btn-primary btn-full">Send Email</button>
+                </div>
+            </div>
+
+            <div class="additional-resources">
+                <h3>Additional Resources</h3>
+                <div class="resource-buttons">
+                    <button class="btn btn-outline">Safety Planning</button>
+                    <button class="btn btn-outline">Local Shelters</button>
+                    <button class="btn btn-outline">Support Groups</button>
+                </div>
+                <p class="privacy-note">
+                    All communications are confidential and secure. You control what information you share.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

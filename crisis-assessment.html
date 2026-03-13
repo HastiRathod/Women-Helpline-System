@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crisis Assessment - Safe Haven</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page crisis-page">
+        <div class="container">
+            <button class="btn btn-ghost back-btn" onclick="navigateTo('dashboard.html')">
+                ← Back to Dashboard
+            </button>
+
+            <div class="assessment-container" id="assessmentContainer">
+                <div class="assessment-header">
+                    <h1>Crisis Assessment</h1>
+                    <div class="progress-indicator">
+                        <span id="questionCounter">1 of 6</span>
+                    </div>
+                    <p>Please answer honestly. This helps us understand how to best support you.</p>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <div class="question-container">
+                    <h3 id="currentQuestion">Are you currently in immediate physical danger?</h3>
+                    
+                    <div class="answer-buttons">
+                        <button class="btn btn-outline" onclick="handleAnswer(true)">Yes</button>
+                        <button class="btn btn-outline" onclick="handleAnswer(false)">No</button>
+                    </div>
+                </div>
+
+                <div class="privacy-note">
+                    🔒 Your responses are confidential and used only to provide appropriate support
+                </div>
+            </div>
+
+            <div class="results-container" id="resultsContainer" style="display: none;">
+                <div class="results-header">
+                    <div class="result-icon" id="resultIcon">✅</div>
+                    <h2>Assessment Complete</h2>
+                </div>
+
+                <div class="result-content" id="resultContent">
+                    <!-- Results will be populated by JavaScript -->
+                </div>
+
+                <div class="result-actions">
+                    <button class="btn btn-outline" onclick="resetAssessment()">Take Assessment Again</button>
+                </div>
+
+                <div class="support-note">
+                    <div class="note-icon">❤️</div>
+                    <p>Remember: This assessment is a guide. Trust your instincts and seek help if you need it.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="crisis-assessment.js"></script>
+</body>
+</html>

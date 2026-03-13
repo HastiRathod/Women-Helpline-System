@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteering - Safe Haven</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page volunteer-page">
+        <div class="container">
+            <button class="btn btn-ghost back-btn" onclick="navigateTo('dashboard.html')">
+                ← Back to Dashboard
+            </button>
+
+            <div class="page-header">
+                <div class="header-icon">❤️</div>
+                <h1>Join Our Volunteer Community</h1>
+                <p>Help us create a safer world for women by sharing your time and skills</p>
+            </div>
+
+            <div class="info-cards">
+                <div class="info-card">
+                    <div class="info-icon">👥</div>
+                    <h3>Community Impact</h3>
+                    <p>Make a difference in women's lives</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⏰</div>
+                    <h3>Flexible Schedule</h3>
+                    <p>Volunteer on your own time</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">❤️</div>
+                    <h3>Full Support</h3>
+                    <p>Training and ongoing guidance</p>
+                </div>
+            </div>
+
+            <div class="volunteer-form-container">
+                <div class="form-header">
+                    <h2>Volunteer Registration</h2>
+                    <p>Tell us about yourself and how you'd like to contribute</p>
+                </div>
+
+                <form class="volunteer-form" onsubmit="handleVolunteerSubmit(event)">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="experience">Relevant Experience</label>
+                        <textarea id="experience" placeholder="Tell us about any relevant experience you have in counseling, social work, advocacy, or related fields..."></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <label class="group-label">Availability</label>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="availability" value="weekday-mornings">
+                                <span>Weekday mornings</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="availability" value="weekday-afternoons">
+                                <span>Weekday afternoons</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="availability" value="weekday-evenings">
+                                <span>Weekday evenings</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="availability" value="weekend-mornings">
+                                <span>Weekend mornings</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="availability" value="weekend-afternoons">
+                                <span>Weekend afternoons</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="availability" value="weekend-evenings">
+                                <span>Weekend evenings</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="availability" value="on-call">
+                                <span>On-call/Emergency</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <label class="group-label">Areas of Interest</label>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="crisis-counseling">
+                                <span>Crisis counseling</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="peer-support">
+                                <span>Peer support</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="admin-support">
+                                <span>Administrative support</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="event-organization">
+                                <span>Event organization</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="legal-assistance">
+                                <span>Legal assistance</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="workshops">
+                                <span>Educational workshops</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="social-media">
+                                <span>Social media advocacy</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="motivation">Why do you want to volunteer with us?</label>
+                        <textarea id="motivation" placeholder="Share what motivates you to help women in our community..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Submit Application</button>
+                </form>
+
+                <div class="form-footer">
+                    <p>All volunteers undergo background checks and receive comprehensive training before beginning their service.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="volunteer.js"></script>
+</body>
+</html>
